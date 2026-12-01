@@ -72,3 +72,11 @@ Run the test suite from the project root:
 ```bash
 python -m unittest discover -s tests
 ```
+
+
+## Docker Initialization
+
+Build command : docker build -t wordle-app .
+
+Run command : docker run -it --rm \
+               wordle-app
